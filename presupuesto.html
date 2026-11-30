@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presupuesto · Circuito Lab</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Circuito Lab</a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="comparativa.html">Comparativa</a>
+        <a href="presentacion.html">Presentación</a>
+        <a href="ubicaciones.html">Ubicaciones</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="shell">
+    <div class="page-intro"><h1>Formulario de presupuesto</h1><p>Practica cómo se solicitan las características de un equipo en un formulario web.</p></div><form class="form-demo">
+      <p class="callout">Demostración local. Usa datos ficticios. Los campos con * son obligatorios.</p>
+      <div class="fila">
+                        <label for="nombre">*Nombre:</label>
+                        <br>
+                        <input id="nombre" type="text" name="nombre" required
+                            placeholder="Ej.: Ana Maria"
+                            pattern="\s*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,}(?:\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})*\s*"
+                            title="Solo se accepta letras y espacios.">
+                    </div>
+
+                    <div class="fila">
+                        <label for="apellidos">*Apellidos:</label>
+                        <br>
+                        <input id="apellidos" type="text" name="Apellidos" required
+                            placeholder="Ej.: García López"
+                            pattern="\s*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,}(?:\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})*\s*"
+                            title="Solo se accepta letras y espacios.">
+                    </div>
+
+                    <div class="fila">
+                        <label for="telefono">*Teléfono:</label>
+                        <br>
+                        <input id="telefono" type="tel" name="Teléfono" required
+                            placeholder="Ej.: +34-612345678" pattern=" *\+[1-9]\d{0,2}-\d{6,14} *">
+                    </div>
+
+                    <div class="fila">
+                        <label for="email">*Correo Electrónico:</label>
+                        <br>
+                        <input id="email" type="email" name="email" required
+                            placeholder="nombre@example.com">
+                    </div>
+
+                    <hr>
+
+                    <!-- PROCESADOR -->
+                    <div class="fila">
+                        <label for="procesador">Procesador:</label><br>
+                        <select id="procesador" name="procesador">
+                            <option value="">Seleccione un procesador</option>
+                            <option>AMD Athlon</option>
+                            <option>AMD Ryzen 3</option>
+                            <option>AMD Ryzen 5</option>
+                            <option>AMD Ryzen 7</option>
+                            <option>AMD Ryzen 9</option>
+                            <option>AMD Ryzen Threadripper</option>
+                            <option>AMD Ryzen AI MAX+</option>
+                            <option>Intel Celeron</option>
+                            <option>Intel Pentium</option>
+                            <option>Intel Core I3</option>
+                            <option>Intel Core 3</option>
+                            <option>Intel Core 5</option>
+                            <option>Intel Core I5</option>
+                            <option>Intel Core 7</option>
+                            <option>Intel Core I7</option>
+                            <option>Intel Core i9</option>
+                            <option>Intel Core Ultra 5</option>
+                            <option>Intel Core Ultra 7</option>
+                            <option>Intel Core Ultra 9</option>
+                            <option>Intel Xeon</option>
+                        </select>
+                    </div>
+                    <!-- MEMORIA RAM -->
+                    <div class="fila">
+                        <label for="ram">Memoria RAM:</label><br>
+                        <select id="ram" name="ram">
+                            <option value="">Seleccione memoria RAM</option>
+
+                            <option>4 GB RAM</option>
+                            <option>8 GB RAM</option>
+                            <option>16 GB RAM</option>
+                            <option>32 GB RAM</option>
+                            <option>64 GB RAM</option>
+
+                        </select>
+                    </div>
+
+                    <!-- Disco duro tipo HDD -->
+
+
+                    <!-- Disco duro tipo SSD -->
+                    <div class="fila">
+                        Puede elegir uno o más disco duro.<br><br>
+                        Tipo SSD: <br>
+                        <input type="checkbox" name="ssd_120gb" value="Si"> 120 GB<br>
+                        <input type="checkbox" name="ssd_128gb" value="Si"> 128 GB<br>
+                        <input type="checkbox" name="ssd_240gb" value="Si"> 240 GB<br>
+                        <input type="checkbox" name="ssd_256gb" value="Si"> 256 GB<br>
+                        <input type="checkbox" name="ssd_480gb" value="Si"> 480 GB<br>
+                        <input type="checkbox" name="ssd_500gb" value="Si"> 500 GB<br>
+                        <input type="checkbox" name="ssd_512gb" value="Si"> 512 GB<br>
+                        <input type="checkbox" name="ssd_1tb" value="Si"> 1 TB<br>
+                        <input type="checkbox" name="ssd_2tb" value="Si"> 2 TB<br>
+                        <input type="checkbox" name="ssd_4tb" value="Si"> 4 TB<br>
+                        <input type="checkbox" name="ssd_8tb" value="Si"> 8 TB<br><br>
+
+
+                        Tipo HDD: <br>
+                        <input type="checkbox" name="hdd_500gb" value="Si"> 500 GB<br>
+                        <input type="checkbox" name="hdd_1tb" value="Si"> 1 TB<br>
+                        <input type="checkbox" name="hdd_2tb" value="Si"> 2 TB<br>
+                        <input type="checkbox" name="hdd_4tb" value="Si"> 4 TB<br>
+                        <input type="checkbox" name="hdd_8tb" value="Si"> 8 TB<br>
+                        <input type="checkbox" name="hdd_12tb" value="Si"> 12 TB<br>
+
+                    </div>
+
+                    <!-- RANGO DE PRECIO -->
+                    <div class="fila">
+                        <label>Rango de precio (€):</label><br>
+
+                        <input type="number" name="precio_min" placeholder="Desde (€)" min="0" step="50">
+
+                        <input type="number" name="precio_max" placeholder="Hasta (€)" min="0" step="50">
+                    </div>
+
+                    <!-- SISTEMA OPERATIVO -->
+                    <div class="fila">
+                        <label>Sistema Operativo:</label><br>
+                        <select name="sistema">
+                            <option value="">Seleccione una opción</option>
+                            <option value="Windows">Windows</option>
+                            <option value="Linux">Linux</option>
+                            <option value="Mac">Mac</option>
+                        </select>
+                    </div>
+
+                    <!-- Color de caja Externa -->
+                    <div class="fila">
+                        <label>Color de caja Externa:</label><br>
+                        <select id="color" name="color">
+                            <option value="">Seleccione un color</option>
+                            <option value="Azul" style="background:blue; color:white;">Azul</option>
+                            <option value="Verde" style="background:green; color:white;">Verde</option>
+                            <option value="Verde Militar" style="background:#4b5320; color:white;">Verde Militar
+                            </option>
+                            <option value="Plateado" style="background:silver;">Plateado</option>
+                            <option value="Gris" style="background:gray; color:white;">Gris</option>
+                            <option value="Gris Oscuro" style="background:#333; color:white;">Gris Oscuro</option>
+                            <option value="Beige" style="background:beige;">Beige</option>
+                            <option value="Rojo" style="background:red; color:white;">Rojo</option>
+                            <option value="Negro" style="background:black; color:white;">Negro</option>
+                        </select>
+
+                        <!-- BOTONES -->
+                        <div class="fila">
+                            <button type="submit">Comprobar campos</button>
+                            <input type="reset" name="Limpiar" value="Borrar">
+                        </div>
+      <p class="form-status" role="status"></p>
+    </form>
+    <script src="formularios.js" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Circuito Lab</strong><p>Práctica académica de HTML y CSS</p></div>
+      <nav aria-label="Información de la práctica">
+        <a href="equipo.html">Equipo</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="presupuesto.html" aria-current="page">Presupuesto</a>
+        <a href="preguntas.html">Preguntas frecuentes</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

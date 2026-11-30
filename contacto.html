@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto · Circuito Lab</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Circuito Lab</a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="comparativa.html">Comparativa</a>
+        <a href="presentacion.html">Presentación</a>
+        <a href="ubicaciones.html">Ubicaciones</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="shell">
+    <div class="page-intro"><h1>Formulario de contacto</h1><p>Prueba el diseño y la validación del formulario.</p></div><form class="form-demo">
+      <p class="callout">Demostración local. Usa datos ficticios. Los campos con * son obligatorios.</p>
+      <div class="fila">
+                        <label for="nombre">*Nombre:</label>
+                        <br>
+                        <input id="nombre" type="text" name="nombre" required
+                            placeholder="Ej.: Ana Maria"
+                            pattern="\s*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,}(?:\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})*\s*"
+                            title="Solo se accepta letras y espacios.">
+                    </div>
+
+                    <div class="fila">
+                        <label for="apellidos">*Apellidos:</label>
+                        <br>
+                        <input id="apellidos" type="text" name="Apellidos" required
+                            placeholder="Ej.: García López"
+                            pattern="\s*[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,}(?:\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,})*\s*"
+                            title="Solo se accepta letras y espacios.">
+                    </div>
+
+                    <div class="fila">
+                        <label for="telefono">*Teléfono:</label>
+                        <br>
+                        <input id="telefono" type="tel" name="Teléfono" required
+                            placeholder="Ej.: +34-612345678" pattern=" *\+[1-9]\d{0,2}-\d{6,14} *">
+                    </div>
+
+                    <div class="fila">
+                        <label for="email">*Email:</label>
+                        <br>
+                        <input id="email" type="email" name="email" required
+                            placeholder="nombre@example.com">
+                    </div>
+
+                    <div class="fila">
+                        <label for="provincia">Provincia (Andalucía):</label>
+                        <br>
+                        <select id="provincia" name="provincia">
+                            <option value="Almería">Almería</option>
+                            <option value="Cádiz">Cádiz</option>
+                            <option value="Córdoba">Córdoba</option>
+                            <option value="Granada">Granada</option>
+                            <option value="Huelva">Huelva</option>
+                            <option value="Jaén">Jaén</option>
+                            <option value="Málaga" selected>Málaga</option>
+                            <option value="Sevilla">Sevilla</option>
+                        </select>
+                    </div>
+
+                    <div class="fila">
+                        <label for="motivo">*Motivo del contacto:</label>
+                        <br>
+                        <textarea id="motivo" name="motivo" required maxlength="300"
+                            placeholder="Escribe el motivo (máx. 300 caracteres)" rows="7"></textarea>
+                    </div>
+
+
+                    <div class="fila">
+                        <button type="submit">Comprobar campos</button>
+                        <input type="reset" name="Limpiar" value="Borrar">
+                    </div>
+      <p class="form-status" role="status"></p>
+    </form>
+    <script src="formularios.js" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Circuito Lab</strong><p>Práctica académica de HTML y CSS</p></div>
+      <nav aria-label="Información de la práctica">
+        <a href="equipo.html">Equipo</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+        <a href="presupuesto.html">Presupuesto</a>
+        <a href="preguntas.html">Preguntas frecuentes</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
